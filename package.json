@@ -1,0 +1,49 @@
+{
+  "name": "@jessecallahan/flipcard",
+  "version": "0.1.0",
+  "description": "FlipCard — a small, framework-free flippable-card format: a vanilla <flip-card> web component plus a Node renderer that bakes the same manifest into a shareable auto-flip GIF.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Jesse Callahan",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jessecallahan/flipcard.git"
+  },
+  "keywords": [
+    "flipcard",
+    "trading-card",
+    "web-component",
+    "gif",
+    "satori"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./browser/flip-card.js": "./browser/flip-card.js",
+    "./assets/*": "./assets/*"
+  },
+  "files": [
+    "dist",
+    "browser",
+    "assets"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "gifwrap": "^0.10.1",
+    "jimp": "^0.22.12",
+    "satori": "^0.64.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.12",
+    "typescript": "^6.0.3"
+  }
+}
